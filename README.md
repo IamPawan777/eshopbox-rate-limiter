@@ -1,4 +1,4 @@
-# Thread-Safe Rate Limiter
+# Rate Limiter
 
 Allows at most **N calls in any 1-second period**, even when many threads call it at once.
 
