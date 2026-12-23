@@ -4,13 +4,6 @@ import java.util.ArrayDeque;
 import java.util.Deque;
 
 public class SlidingWindowRateLimiter implements RateLimiter {
-
-//	@Override
-//	public boolean allowRequest() {
-//		// TODO Auto-generated method stub
-//		return false;
-//	}
-	
 	
 	private static final long ONE_SECOND_IN_NANOS = 1_000_000_000L;
 
@@ -24,7 +17,6 @@ public class SlidingWindowRateLimiter implements RateLimiter {
         this.limit = limit;
     }
 
-    // synchronized: checking the count and recording the call happen as one step
     @Override
     public synchronized boolean allowRequest() {
         long now = System.nanoTime();
